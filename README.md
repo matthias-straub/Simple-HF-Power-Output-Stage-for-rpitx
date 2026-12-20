@@ -55,7 +55,7 @@ I also use additional local supply buffering:
   |
   +--- 10...47 uF - GND    <- optional bulk capacitor
   |
- IXDN602PI
+ IXDN602PI VCC
 ```
 
 The **100 nF capacitor directly at the IC is the important one**.
